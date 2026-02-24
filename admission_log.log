@@ -848,3 +848,419 @@ Stacktrace:
 2026-02-24 12:53:52,117 - INFO -    Match Found: DORCAS NDUTA MUTITU
 2026-02-24 12:53:54,893 - INFO -    SUCCESS: A002549599 marked as commited.
 2026-02-24 12:53:55,959 - INFO - Execution Finished.
+2026-02-24 13:58:42,831 - INFO - Database connected. Found 18 pending students.
+2026-02-24 13:58:54,303 - CRITICAL - Script aborted due to critical error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.109)
+Stacktrace:
+#0 0x55ecb05d9392 <unknown>
+#1 0x55ecb00082d6 <unknown>
+#2 0x55ecaffdf4c2 <unknown>
+#3 0x55ecb0088dbe <unknown>
+#4 0x55ecb00a1bb9 <unknown>
+#5 0x55ecb007f747 <unknown>
+#6 0x55ecb004cab2 <unknown>
+#7 0x55ecb004d925 <unknown>
+#8 0x55ecb059dbe4 <unknown>
+#9 0x55ecb05a0f26 <unknown>
+#10 0x55ecb05a09de <unknown>
+#11 0x55ecb05a1399 <unknown>
+#12 0x55ecb058d4fa <unknown>
+#13 0x55ecb05a171a <unknown>
+#14 0x55ecb05757c9 <unknown>
+#15 0x55ecb05c69c9 <unknown>
+#16 0x55ecb05c6bbd <unknown>
+#17 0x55ecb05d869e <unknown>
+#18 0x7f074f0937db <unknown>
+
+2026-02-24 13:58:54,365 - INFO - Execution Finished.
+2026-02-24 13:59:21,969 - INFO - Database connected. Found 18 pending students.
+2026-02-24 13:59:26,403 - INFO - Processing: VIVIAN WANJIRU WANGARI (A000866084)
+2026-02-24 13:59:29,117 - WARNING -    No portal match found for VIVIAN WANJIRU WANGARI with prefix A000866
+2026-02-24 13:59:29,117 - INFO - Processing: WAYNE FAVOUR (A002617422)
+2026-02-24 13:59:31,293 - WARNING -    No portal match found for WAYNE FAVOUR with prefix A002617
+2026-02-24 13:59:31,294 - INFO - Processing: SIMON NJOROGE NJUNGE (A000113397)
+2026-02-24 13:59:33,459 - WARNING -    No portal match found for SIMON NJOROGE NJUNGE with prefix A000113
+2026-02-24 13:59:33,459 - INFO - Processing: JAMIE WAMBUA KAMUSA (A001276414)
+2026-02-24 13:59:35,650 - WARNING -    No portal match found for JAMIE WAMBUA KAMUSA with prefix A001276
+2026-02-24 13:59:35,651 - INFO - Processing: JANE WAITHERA MBURU (A000024325)
+2026-02-24 13:59:37,857 - WARNING -    No portal match found for JANE WAITHERA MBURU with prefix A000024
+2026-02-24 13:59:37,857 - INFO - Processing: TERESIAH NDUTA GITAU (A001107763)
+2026-02-24 13:59:40,037 - WARNING -    No portal match found for TERESIAH NDUTA GITAU with prefix A001107
+2026-02-24 13:59:40,037 - INFO - Processing: JANE KANINI MECEVEKI (A000362503)
+2026-02-24 13:59:42,207 - WARNING -    No portal match found for JANE KANINI MECEVEKI with prefix A000362
+2026-02-24 13:59:42,207 - INFO - Processing: CHRIS MUSEMBI MUOKA (A000683881)
+2026-02-24 13:59:44,389 - WARNING -    No portal match found for CHRIS MUSEMBI MUOKA with prefix A000683
+2026-02-24 13:59:44,389 - INFO - Processing: SIMON TAJEU (A000953392)
+2026-02-24 13:59:46,541 - WARNING -    No portal match found for SIMON TAJEU with prefix A000953
+2026-02-24 13:59:46,542 - INFO - Processing: MARY MURUGI (A001402081)
+2026-02-24 13:59:48,717 - WARNING -    No portal match found for MARY MURUGI with prefix A001402
+2026-02-24 13:59:48,717 - INFO - Processing: CHRISTINE WANGARE (A000690815)
+2026-02-24 13:59:50,877 - WARNING -    No portal match found for CHRISTINE WANGARE with prefix A000690
+2026-02-24 13:59:50,877 - INFO - Processing: HELLEN KERUBO (A000359251)
+2026-02-24 13:59:53,043 - WARNING -    No portal match found for HELLEN KERUBO with prefix A000359
+2026-02-24 13:59:53,044 - INFO - Processing: ALEX WAITA NGEWA (A000968784)
+2026-02-24 13:59:55,226 - WARNING -    No portal match found for ALEX WAITA NGEWA with prefix A000968
+2026-02-24 13:59:55,226 - INFO - Processing: YVONNE WANGARI KARANJA (A000362387)
+2026-02-24 13:59:57,392 - WARNING -    No portal match found for YVONNE WANGARI KARANJA with prefix A000362
+2026-02-24 13:59:57,392 - INFO - Processing: FLORENCE MUTHONI MWIHAKI (A000451402)
+2026-02-24 13:59:59,593 - INFO -    Match Found: FLORENCE MUTHONI MWIHAKI
+2026-02-24 14:00:02,428 - INFO -    SUCCESS: A000451402 marked as commited.
+2026-02-24 14:00:03,429 - INFO - Processing: STEPHEN KARIUKI (A001025481)
+2026-02-24 14:00:05,639 - WARNING -    No portal match found for STEPHEN KARIUKI with prefix A001025
+2026-02-24 14:00:05,639 - INFO - Processing: BLESSING MWENDWA (A000779597)
+2026-02-24 14:00:07,803 - WARNING -    No portal match found for BLESSING MWENDWA with prefix A000779
+2026-02-24 14:00:07,803 - INFO - Processing: IAN MWAURA (A000484193)
+2026-02-24 14:00:10,007 - WARNING -    No portal match found for IAN MWAURA with prefix A000484
+2026-02-24 14:00:10,071 - INFO - Execution Finished.
+2026-02-24 14:03:40,888 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,888 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,888 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,889 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,890 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,890 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,891 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,891 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,892 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,892 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,893 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,893 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,894 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,895 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,898 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,900 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,900 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,900 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,901 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,902 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,902 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,903 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,903 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,903 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,904 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,905 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,905 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,906 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,906 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,906 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,907 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,907 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,908 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,908 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,909 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,909 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/element
+2026-02-24 14:03:40,910 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,910 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,910 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b/refresh
+2026-02-24 14:03:40,911 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b
+2026-02-24 14:03:40,911 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b
+2026-02-24 14:03:40,912 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=33541): Failed to establish a new connection: [Errno 111] Connection refused")': /session/4794c4017eea789f400e9c24addd471b
+2026-02-24 14:25:02,411 - INFO - Database connected. Found 19 pending students.
+2026-02-24 14:25:05,798 - INFO - Processing: VIVIAN WANJIRU WANGARI (A000866084)
+2026-02-24 14:25:08,111 - WARNING -    No portal match found for VIVIAN WANJIRU WANGARI with prefix A000866
+2026-02-24 14:25:08,111 - INFO - Processing: WAYNE FAVOUR (A002617422)
+2026-02-24 14:25:10,286 - WARNING -    No portal match found for WAYNE FAVOUR with prefix A002617
+2026-02-24 14:25:10,286 - INFO - Processing: SIMON NJOROGE NJUNGE (A000113397)
+2026-02-24 14:25:12,446 - WARNING -    No portal match found for SIMON NJOROGE NJUNGE with prefix A000113
+2026-02-24 14:25:12,447 - INFO - Processing: JAMIE WAMBUA KAMUSA (A001276414)
+2026-02-24 14:25:14,659 - WARNING -    No portal match found for JAMIE WAMBUA KAMUSA with prefix A001276
+2026-02-24 14:25:14,659 - INFO - Processing: JANE WAITHERA MBURU (A000024325)
+2026-02-24 14:25:16,849 - WARNING -    No portal match found for JANE WAITHERA MBURU with prefix A000024
+2026-02-24 14:25:16,850 - INFO - Processing: TERESIAH NDUTA GITAU (A001107763)
+2026-02-24 14:25:19,027 - WARNING -    No portal match found for TERESIAH NDUTA GITAU with prefix A001107
+2026-02-24 14:25:19,027 - INFO - Processing: JANE KANINI MECEVEKI (A000362503)
+2026-02-24 14:25:21,220 - WARNING -    No portal match found for JANE KANINI MECEVEKI with prefix A000362
+2026-02-24 14:25:21,220 - INFO - Processing: FELIX NYAGUNE (A000998993)
+2026-02-24 14:25:23,382 - WARNING -    No portal match found for FELIX NYAGUNE with prefix A000998
+2026-02-24 14:25:23,382 - INFO - Processing: STEPHEN KITHEKA (A001045522)
+2026-02-24 14:25:25,536 - WARNING -    No portal match found for STEPHEN KITHEKA with prefix A001045
+2026-02-24 14:25:25,536 - INFO - Processing: CHRIS MUSEMBI MUOKA (A000683881)
+2026-02-24 14:25:27,695 - WARNING -    No portal match found for CHRIS MUSEMBI MUOKA with prefix A000683
+2026-02-24 14:25:27,695 - INFO - Processing: SIMON TAJEU (A000953392)
+2026-02-24 14:25:29,885 - WARNING -    No portal match found for SIMON TAJEU with prefix A000953
+2026-02-24 14:25:29,885 - INFO - Processing: MARY MURUGI (A001402081)
+2026-02-24 14:25:32,041 - WARNING -    No portal match found for MARY MURUGI with prefix A001402
+2026-02-24 14:25:32,041 - INFO - Processing: CHRISTINE WANGARE (A000690815)
+2026-02-24 14:25:34,222 - INFO -    Match Found: CHRISTINE WANGARE
+2026-02-24 14:25:42,038 - ERROR -    Failed to process A000690815: Message: 
+
+2026-02-24 14:25:42,064 - INFO - Processing: HELLEN KERUBO (A000359251)
+2026-02-24 14:25:44,420 - WARNING -    No portal match found for HELLEN KERUBO with prefix A000359
+2026-02-24 14:25:44,420 - INFO - Processing: ALEX WAITA NGEWA (A000968784)
+2026-02-24 14:25:46,587 - WARNING -    No portal match found for ALEX WAITA NGEWA with prefix A000968
+2026-02-24 14:25:46,587 - INFO - Processing: YVONNE WANGARI KARANJA (A000362387)
+2026-02-24 14:25:48,779 - INFO -    Match Found: YVONNE WANGARI KARANJA
+2026-02-24 14:25:56,531 - ERROR -    Failed to process A000362387: Message: 
+
+2026-02-24 14:25:56,551 - INFO - Processing: STEPHEN KARIUKI (A001025481)
+2026-02-24 14:25:58,907 - WARNING -    No portal match found for STEPHEN KARIUKI with prefix A001025
+2026-02-24 14:25:58,907 - INFO - Processing: BLESSING MWENDWA (A000779597)
+2026-02-24 14:26:01,081 - WARNING -    No portal match found for BLESSING MWENDWA with prefix A000779
+2026-02-24 14:26:01,081 - INFO - Processing: IAN MWAURA (A000484193)
+2026-02-24 14:26:03,261 - WARNING -    No portal match found for IAN MWAURA with prefix A000484
+2026-02-24 14:26:03,325 - INFO - Execution Finished.
+2026-02-24 14:29:36,271 - INFO - Database connected. Found 19 pending students.
+2026-02-24 14:29:39,897 - INFO - Processing: VIVIAN WANJIRU WANGARI (A000866084)
+2026-02-24 14:29:42,633 - WARNING -    No portal match found for VIVIAN WANJIRU WANGARI with prefix A000866
+2026-02-24 14:29:42,633 - INFO - Processing: WAYNE FAVOUR (A002617422)
+2026-02-24 14:29:44,784 - WARNING -    No portal match found for WAYNE FAVOUR with prefix A002617
+2026-02-24 14:29:44,784 - INFO - Processing: SIMON NJOROGE NJUNGE (A000113397)
+2026-02-24 14:29:46,982 - WARNING -    No portal match found for SIMON NJOROGE NJUNGE with prefix A000113
+2026-02-24 14:29:46,982 - INFO - Processing: JAMIE WAMBUA KAMUSA (A001276414)
+2026-02-24 14:29:49,163 - WARNING -    No portal match found for JAMIE WAMBUA KAMUSA with prefix A001276
+2026-02-24 14:29:49,163 - INFO - Processing: JANE WAITHERA MBURU (A000024325)
+2026-02-24 14:29:51,348 - WARNING -    No portal match found for JANE WAITHERA MBURU with prefix A000024
+2026-02-24 14:29:51,348 - INFO - Processing: TERESIAH NDUTA GITAU (A001107763)
+2026-02-24 14:29:53,530 - WARNING -    No portal match found for TERESIAH NDUTA GITAU with prefix A001107
+2026-02-24 14:29:53,530 - INFO - Processing: JANE KANINI MECEVEKI (A000362503)
+2026-02-24 14:29:55,725 - INFO -    Match Found: JANE KANINI MECEVEKI
+2026-02-24 14:29:58,570 - INFO -    SUCCESS: A000362503 marked as commited.
+2026-02-24 14:29:59,570 - INFO - Processing: FELIX NYAGUNE (A000998993)
+2026-02-24 14:30:01,745 - WARNING -    No portal match found for FELIX NYAGUNE with prefix A000998
+2026-02-24 14:30:01,745 - INFO - Processing: STEPHEN KITHEKA (A001045522)
+2026-02-24 14:30:03,929 - WARNING -    No portal match found for STEPHEN KITHEKA with prefix A001045
+2026-02-24 14:30:03,929 - INFO - Processing: CHRIS MUSEMBI MUOKA (A000683881)
+2026-02-24 14:30:06,108 - WARNING -    No portal match found for CHRIS MUSEMBI MUOKA with prefix A000683
+2026-02-24 14:30:06,108 - INFO - Processing: SIMON TAJEU (A000953392)
+2026-02-24 14:30:08,271 - WARNING -    No portal match found for SIMON TAJEU with prefix A000953
+2026-02-24 14:30:08,271 - INFO - Processing: MARY MURUGI (A001402081)
+2026-02-24 14:30:10,434 - WARNING -    No portal match found for MARY MURUGI with prefix A001402
+2026-02-24 14:30:10,434 - INFO - Processing: CHRISTINE WANGARE (A000690815)
+2026-02-24 14:30:12,625 - INFO -    Match Found: CHRISTINE WANGARE
+2026-02-24 14:30:15,411 - INFO -    SUCCESS: A000690815 marked as commited.
+2026-02-24 14:30:16,411 - INFO - Processing: HELLEN KERUBO (A000359251)
+2026-02-24 14:30:18,583 - WARNING -    No portal match found for HELLEN KERUBO with prefix A000359
+2026-02-24 14:30:18,583 - INFO - Processing: ALEX WAITA NGEWA (A000968784)
+2026-02-24 14:30:20,785 - INFO -    Match Found: ALEX WAITA NGEWA
+2026-02-24 14:30:23,564 - INFO -    SUCCESS: A000968784 marked as commited.
+2026-02-24 14:30:24,565 - INFO - Processing: YVONNE WANGARI KARANJA (A000362387)
+2026-02-24 14:30:26,739 - INFO -    Match Found: YVONNE WANGARI KARANJA
+2026-02-24 14:30:29,539 - INFO -    SUCCESS: A000362387 marked as commited.
+2026-02-24 14:30:30,539 - INFO - Processing: STEPHEN KARIUKI (A001025481)
+2026-02-24 14:30:32,725 - WARNING -    No portal match found for STEPHEN KARIUKI with prefix A001025
+2026-02-24 14:30:32,725 - INFO - Processing: BLESSING MWENDWA (A000779597)
+2026-02-24 14:30:34,976 - INFO -    Match Found: BLESSING MWENDWA
+2026-02-24 14:30:37,765 - INFO -    SUCCESS: A000779597 marked as commited.
+2026-02-24 14:30:38,765 - INFO - Processing: IAN MWAURA (A000484193)
+2026-02-24 14:30:40,949 - INFO -    Match Found: IAN MWAURA
+2026-02-24 14:30:44,783 - INFO -    SUCCESS: A000484193 marked as commited.
+2026-02-24 14:30:45,848 - INFO - Execution Finished.
+2026-02-24 14:31:11,221 - INFO - Database connected. Found 13 pending students.
+2026-02-24 14:31:15,680 - INFO - Processing: VIVIAN WANJIRU WANGARI (A000866084)
+2026-02-24 14:31:17,852 - WARNING -    No portal match found for VIVIAN WANJIRU WANGARI with prefix A000866
+2026-02-24 14:31:17,852 - INFO - Processing: WAYNE FAVOUR (A002617422)
+2026-02-24 14:31:20,047 - WARNING -    No portal match found for WAYNE FAVOUR with prefix A002617
+2026-02-24 14:31:20,047 - INFO - Processing: SIMON NJOROGE NJUNGE (A000113397)
+2026-02-24 14:31:21,527 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /session/baf7dbe4ad33b601aba22f9eafd83403
+2026-02-24 14:31:21,528 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51651): Failed to establish a new connection: [Errno 111] Connection refused")': /session/baf7dbe4ad33b601aba22f9eafd83403
+2026-02-24 14:31:21,528 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51651): Failed to establish a new connection: [Errno 111] Connection refused")': /session/baf7dbe4ad33b601aba22f9eafd83403
+2026-02-24 14:31:21,528 - INFO - Execution Finished.
+2026-02-24 14:32:53,731 - INFO - Database connected. Found 13 pending students.
+2026-02-24 14:32:58,721 - INFO - Processing: VIVIAN WANJIRU WANGARI (A000866084)
+2026-02-24 14:33:01,015 - WARNING -    No portal match found for VIVIAN WANJIRU WANGARI with prefix A000866
+2026-02-24 14:33:01,015 - INFO - Processing: WAYNE FAVOUR (A002617422)
+2026-02-24 14:33:03,197 - WARNING -    No portal match found for WAYNE FAVOUR with prefix A002617
+2026-02-24 14:33:03,197 - INFO - Processing: SIMON NJOROGE NJUNGE (A000113397)
+2026-02-24 14:33:05,370 - WARNING -    No portal match found for SIMON NJOROGE NJUNGE with prefix A000113
+2026-02-24 14:33:05,370 - INFO - Processing: JAMIE WAMBUA KAMUSA (A001276414)
+2026-02-24 14:33:07,571 - WARNING -    No portal match found for JAMIE WAMBUA KAMUSA with prefix A001276
+2026-02-24 14:33:07,571 - INFO - Processing: JANE WAITHERA MBURU (A000024325)
+2026-02-24 14:33:09,800 - WARNING -    No portal match found for JANE WAITHERA MBURU with prefix A000024
+2026-02-24 14:33:09,801 - INFO - Processing: TERESIAH NDUTA GITAU (A001107763)
+2026-02-24 14:33:11,978 - WARNING -    No portal match found for TERESIAH NDUTA GITAU with prefix A001107
+2026-02-24 14:33:11,978 - INFO - Processing: FELIX NYAGUNE (A000998993)
+2026-02-24 14:33:14,157 - WARNING -    No portal match found for FELIX NYAGUNE with prefix A000998
+2026-02-24 14:33:14,157 - INFO - Processing: STEPHEN KITHEKA (A001045522)
+2026-02-24 14:33:16,378 - WARNING -    No portal match found for STEPHEN KITHEKA with prefix A001045
+2026-02-24 14:33:16,378 - INFO - Processing: CHRIS MUSEMBI MUOKA (A000683881)
+2026-02-24 14:33:18,540 - WARNING -    No portal match found for CHRIS MUSEMBI MUOKA with prefix A000683
+2026-02-24 14:33:18,540 - INFO - Processing: SIMON TAJEU (A000953392)
+2026-02-24 14:33:20,704 - WARNING -    No portal match found for SIMON TAJEU with prefix A000953
+2026-02-24 14:33:20,704 - INFO - Processing: MARY MURUGI (A001402081)
+2026-02-24 14:33:22,869 - WARNING -    No portal match found for MARY MURUGI with prefix A001402
+2026-02-24 14:33:22,869 - INFO - Processing: HELLEN KERUBO (A000359251)
+2026-02-24 14:33:25,050 - WARNING -    No portal match found for HELLEN KERUBO with prefix A000359
+2026-02-24 14:33:25,050 - INFO - Processing: STEPHEN KARIUKI (A001025481)
+2026-02-24 14:33:27,211 - WARNING -    No portal match found for STEPHEN KARIUKI with prefix A001025
+2026-02-24 14:33:27,276 - INFO - Execution Finished.
+2026-02-24 16:15:35,210 - INFO - Database connected. Found 41 pending students.
+2026-02-24 16:15:40,040 - INFO - Processing: DAREL ODE (A001324125)
+2026-02-24 16:15:42,602 - WARNING -    No portal match found for DAREL ODE with prefix A001324
+2026-02-24 16:15:42,602 - INFO - Processing: VIVIAN WANJIRU WANGARI (A000866084)
+2026-02-24 16:15:45,012 - WARNING -    No portal match found for VIVIAN WANJIRU WANGARI with prefix A000866
+2026-02-24 16:15:45,013 - INFO - Processing: WAYNE FAVOUR (A002617422)
+2026-02-24 16:15:47,371 - WARNING -    No portal match found for WAYNE FAVOUR with prefix A002617
+2026-02-24 16:15:47,371 - INFO - Processing: MACHIRA ABEL IRUNGU (A000245070)
+2026-02-24 16:15:49,741 - WARNING -    No portal match found for MACHIRA ABEL IRUNGU with prefix A000245
+2026-02-24 16:15:49,741 - INFO - Processing: SIMON NJOROGE NJUNGE (A000113397)
+2026-02-24 16:15:52,033 - WARNING -    No portal match found for SIMON NJOROGE NJUNGE with prefix A000113
+2026-02-24 16:15:52,033 - INFO - Processing: SAMUEL KANYI (A001023929)
+2026-02-24 16:15:54,399 - WARNING -    No portal match found for SAMUEL KANYI with prefix A001023
+2026-02-24 16:15:54,399 - INFO - Processing: JAMIE WAMBUA KAMUSA (A001276414)
+2026-02-24 16:15:56,757 - WARNING -    No portal match found for JAMIE WAMBUA KAMUSA with prefix A001276
+2026-02-24 16:15:56,757 - INFO - Processing: JOSEPH WABULE MUKABWA (A001410597)
+2026-02-24 16:15:59,087 - WARNING -    No portal match found for JOSEPH WABULE MUKABWA with prefix A001410
+2026-02-24 16:15:59,087 - INFO - Processing: BRIAN WAWERU MAINA (A000957206)
+2026-02-24 16:16:01,425 - WARNING -    No portal match found for BRIAN WAWERU MAINA with prefix A000957
+2026-02-24 16:16:01,425 - INFO - Processing: JANE WAITHERA MBURU (A000024325)
+2026-02-24 16:16:03,807 - WARNING -    No portal match found for JANE WAITHERA MBURU with prefix A000024
+2026-02-24 16:16:03,807 - INFO - Processing: JOSHUA ONSONGO (A000495840)
+2026-02-24 16:16:06,159 - WARNING -    No portal match found for JOSHUA ONSONGO with prefix A000495
+2026-02-24 16:16:06,159 - INFO - Processing: PERMINUS MBUGUA (A000826572)
+2026-02-24 16:16:08,515 - WARNING -    No portal match found for PERMINUS MBUGUA with prefix A000826
+2026-02-24 16:16:08,515 - INFO - Processing: JOY ESTHER (A001357755)
+2026-02-24 16:16:10,945 - WARNING -    No portal match found for JOY ESTHER with prefix A001357
+2026-02-24 16:16:10,945 - INFO - Processing: GODWIN SANINGO SAITAGA (A000035057)
+2026-02-24 16:16:13,304 - INFO -    Match Found: GODWIN SANINGO SAITAGA
+2026-02-24 16:16:16,352 - INFO -    SUCCESS: A000035057 marked as commited.
+2026-02-24 16:16:17,353 - INFO - Processing: KINUTHIA RACHEAL WAIRIMU (A002239026)
+2026-02-24 16:16:19,696 - WARNING -    No portal match found for KINUTHIA RACHEAL WAIRIMU with prefix A002239
+2026-02-24 16:16:19,696 - INFO - Processing: DENNIS MUKWANA OKHENGA (A001370116)
+2026-02-24 16:16:22,030 - WARNING -    No portal match found for DENNIS MUKWANA OKHENGA with prefix A001370
+2026-02-24 16:16:22,030 - INFO - Processing: MAGDALENE NDUKU WANAINA (A001357220)
+2026-02-24 16:16:24,432 - WARNING -    No portal match found for MAGDALENE NDUKU WANAINA with prefix A001357
+2026-02-24 16:16:24,432 - INFO - Processing: TERESIAH NDUTA GITAU (A001107763)
+2026-02-24 16:16:26,787 - WARNING -    No portal match found for TERESIAH NDUTA GITAU with prefix A001107
+2026-02-24 16:16:26,787 - INFO - Processing: MOSES KITHOME (A000788474)
+2026-02-24 16:16:29,219 - INFO -    Match Found: MOSES KITHOME
+2026-02-24 16:16:46,358 - ERROR -    Failed to process A000788474: Message: 
+
+2026-02-24 16:16:46,388 - INFO - Processing: NICHOLAS MUTUA (A000306912)
+2026-02-24 16:16:48,946 - WARNING -    No portal match found for NICHOLAS MUTUA with prefix A000306
+2026-02-24 16:16:48,947 - INFO - Processing: YOSIA OKAGE ()
+2026-02-24 16:16:51,494 - WARNING -    No portal match found for YOSIA OKAGE with prefix 
+2026-02-24 16:16:51,495 - INFO - Processing: WANJIRU BENJAMIN MAINA (A001370113)
+2026-02-24 16:16:53,840 - WARNING -    No portal match found for WANJIRU BENJAMIN MAINA with prefix A001370
+2026-02-24 16:16:53,840 - INFO - Processing: DAVID RIOBAI (00)
+2026-02-24 16:16:56,579 - WARNING -    No portal match found for DAVID RIOBAI with prefix 
+2026-02-24 16:16:56,580 - INFO - Processing: PATRICK LEVI OCHIENG (A000052462)
+2026-02-24 16:16:58,951 - INFO -    Match Found: PATRICK LEVI OCHIENG
+2026-02-24 16:17:01,980 - INFO -    SUCCESS: A000052462 marked as commited.
+2026-02-24 16:17:02,980 - INFO - Processing: KELVIN KINYANJUI (A000547213)
+2026-02-24 16:17:05,353 - WARNING -    No portal match found for KELVIN KINYANJUI with prefix A000547
+2026-02-24 16:17:05,353 - INFO - Processing: FELIX NYAGUNE (A000998993)
+2026-02-24 16:17:07,706 - WARNING -    No portal match found for FELIX NYAGUNE with prefix A000998
+2026-02-24 16:17:07,706 - INFO - Processing: LENNY MAINA (A000518677)
+2026-02-24 16:17:10,027 - WARNING -    No portal match found for LENNY MAINA with prefix A000518
+2026-02-24 16:17:10,027 - INFO - Processing: DANIEL MWANGI (99)
+2026-02-24 16:17:12,770 - WARNING -    No portal match found for DANIEL MWANGI with prefix 
+2026-02-24 16:17:12,770 - INFO - Processing: DEBORAH WANGUI (87)
+2026-02-24 16:17:15,472 - WARNING -    No portal match found for DEBORAH WANGUI with prefix 
+2026-02-24 16:17:15,472 - INFO - Processing: STEPHEN KITHEKA (A001045522)
+2026-02-24 16:17:17,810 - WARNING -    No portal match found for STEPHEN KITHEKA with prefix A001045
+2026-02-24 16:17:17,810 - INFO - Processing: DORCAS NYANSIABOKA (111)
+2026-02-24 16:17:20,540 - WARNING -    No portal match found for DORCAS NYANSIABOKA with prefix 
+2026-02-24 16:17:20,540 - INFO - Processing: CHRIS MUSEMBI MUOKA (A000683881)
+2026-02-24 16:17:22,855 - WARNING -    No portal match found for CHRIS MUSEMBI MUOKA with prefix A000683
+2026-02-24 16:17:22,855 - INFO - Processing: DORCAS KENDI (A001109996)
+2026-02-24 16:17:25,222 - WARNING -    No portal match found for DORCAS KENDI with prefix A001109
+2026-02-24 16:17:25,222 - INFO - Processing: SIMON TAJEU (A000953392)
+2026-02-24 16:17:27,551 - WARNING -    No portal match found for SIMON TAJEU with prefix A000953
+2026-02-24 16:17:27,551 - INFO - Processing: MARY MURUGI (A001402081)
+2026-02-24 16:17:29,870 - WARNING -    No portal match found for MARY MURUGI with prefix A001402
+2026-02-24 16:17:29,870 - INFO - Processing: JONATHAN KASAINE (23)
+2026-02-24 16:17:32,590 - WARNING -    No portal match found for JONATHAN KASAINE with prefix 
+2026-02-24 16:17:32,590 - INFO - Processing: AMOS PARSIMEI (231)
+2026-02-24 16:17:35,290 - WARNING -    No portal match found for AMOS PARSIMEI with prefix 
+2026-02-24 16:17:35,290 - INFO - Processing: ALEX NJOROGE (876)
+2026-02-24 16:17:37,982 - WARNING -    No portal match found for ALEX NJOROGE with prefix 
+2026-02-24 16:17:37,982 - INFO - Processing: HELLEN KERUBO (A000359251)
+2026-02-24 16:17:40,321 - WARNING -    No portal match found for HELLEN KERUBO with prefix A000359
+2026-02-24 16:17:40,321 - INFO - Processing: STEPHEN KARIUKI (A001025481)
+2026-02-24 16:17:42,645 - WARNING -    No portal match found for STEPHEN KARIUKI with prefix A001025
+2026-02-24 16:17:42,645 - INFO - Processing: VANESSA WARINGA (788)
+2026-02-24 16:17:45,349 - WARNING -    No portal match found for VANESSA WARINGA with prefix 
+2026-02-24 16:17:45,431 - INFO - Execution Finished.
+2026-02-24 16:35:20,336 - INFO - Database connected. Found 39 pending students.
+2026-02-24 16:35:23,835 - INFO - Processing: DAREL ODE (A001324125)
+2026-02-24 16:35:26,261 - INFO -    Match Found: DAREL ODE
+2026-02-24 16:35:29,353 - INFO -    SUCCESS: A001324125 marked as commited.
+2026-02-24 16:35:30,354 - INFO - Processing: VIVIAN WANJIRU WANGARI (A000866084)
+2026-02-24 16:35:32,713 - WARNING -    No portal match found for VIVIAN WANJIRU WANGARI with prefix A000866
+2026-02-24 16:35:32,713 - INFO - Processing: WAYNE FAVOUR (A002617422)
+2026-02-24 16:35:35,061 - WARNING -    No portal match found for WAYNE FAVOUR with prefix A002617
+2026-02-24 16:35:35,061 - INFO - Processing: MACHIRA ABEL IRUNGU (A000245070)
+2026-02-24 16:35:37,478 - INFO -    Match Found: MACHIRA ABEL IRUNGU
+2026-02-24 16:35:40,538 - INFO -    SUCCESS: A000245070 marked as commited.
+2026-02-24 16:35:41,539 - INFO - Processing: SIMON NJOROGE NJUNGE (A000113397)
+2026-02-24 16:35:43,921 - WARNING -    No portal match found for SIMON NJOROGE NJUNGE with prefix A000113
+2026-02-24 16:35:43,921 - INFO - Processing: SAMUEL KANYI (A001023929)
+2026-02-24 16:35:46,246 - WARNING -    No portal match found for SAMUEL KANYI with prefix A001023
+2026-02-24 16:35:46,246 - INFO - Processing: JAMIE WAMBUA KAMUSA (A001276414)
+2026-02-24 16:35:48,581 - WARNING -    No portal match found for JAMIE WAMBUA KAMUSA with prefix A001276
+2026-02-24 16:35:48,582 - INFO - Processing: JOSEPH WABULE MUKABWA (A001410597)
+2026-02-24 16:35:50,913 - INFO -    Match Found: JOSEPH WABULE MUKABWA
+2026-02-24 16:35:53,943 - INFO -    SUCCESS: A001410597 marked as commited.
+2026-02-24 16:35:54,944 - INFO - Processing: BRIAN WAWERU MAINA (A000957206)
+2026-02-24 16:35:57,319 - INFO -    Match Found: BRIAN WAWERU MAINA
+2026-02-24 16:36:00,363 - INFO -    SUCCESS: A000957206 marked as commited.
+2026-02-24 16:36:01,364 - INFO - Processing: JANE WAITHERA MBURU (A000024325)
+2026-02-24 16:36:03,770 - WARNING -    No portal match found for JANE WAITHERA MBURU with prefix A000024
+2026-02-24 16:36:03,771 - INFO - Processing: JOSHUA ONSONGO (A000495840)
+2026-02-24 16:36:06,140 - INFO -    Match Found: JOSHUA ONSONGO
+2026-02-24 16:36:09,165 - INFO -    SUCCESS: A000495840 marked as commited.
+2026-02-24 16:36:10,166 - INFO - Processing: PERMINUS MBUGUA (A000826572)
+2026-02-24 16:36:12,563 - INFO -    Match Found: PERMINUS MBUGUA
+2026-02-24 16:36:16,115 - INFO -    SUCCESS: A000826572 marked as commited.
+2026-02-24 16:36:17,115 - INFO - Processing: JOY ESTHER (A001357755)
+2026-02-24 16:36:19,580 - INFO -    Match Found: JOY ESTHER
+2026-02-24 16:36:22,685 - INFO -    SUCCESS: A001357755 marked as commited.
+2026-02-24 16:36:23,685 - INFO - Processing: KINUTHIA RACHEAL WAIRIMU (A002239026)
+2026-02-24 16:36:26,126 - INFO -    Match Found: KINUTHIA RACHEAL WAIRIMU
+2026-02-24 16:36:29,223 - INFO -    SUCCESS: A002239026 marked as commited.
+2026-02-24 16:36:30,223 - INFO - Processing: DENNIS MUKWANA OKHENGA (A001370116)
+2026-02-24 16:36:32,648 - INFO -    Match Found: DENNIS MUKWANA OKHENGA
+2026-02-24 16:36:35,711 - INFO -    SUCCESS: A001370116 marked as commited.
+2026-02-24 16:36:36,777 - INFO - Processing: MAGDALENE NDUKU WANAINA (A001357220)
+2026-02-24 16:36:39,193 - WARNING -    No portal match found for MAGDALENE NDUKU WANAINA with prefix A001357
+2026-02-24 16:36:39,193 - INFO - Processing: TERESIAH NDUTA GITAU (A001107763)
+2026-02-24 16:36:41,595 - WARNING -    No portal match found for TERESIAH NDUTA GITAU with prefix A001107
+2026-02-24 16:36:41,595 - INFO - Processing: MOSES KITHOME (A000788474)
+2026-02-24 16:36:43,976 - INFO -    Match Found: MOSES KITHOME
+2026-02-24 16:37:00,648 - ERROR -    Failed to process A000788474: Message: 
+
+2026-02-24 16:37:00,683 - INFO - Processing: NICHOLAS MUTUA (A000306912)
+2026-02-24 16:37:03,306 - INFO -    Match Found: NICHOLAS MUTUA
+2026-02-24 16:37:06,339 - INFO -    SUCCESS: A000306912 marked as commited.
+2026-02-24 16:37:07,339 - INFO - Processing: YOSIA OKAGE ()
+2026-02-24 16:37:10,102 - WARNING -    No portal match found for YOSIA OKAGE with prefix 
+2026-02-24 16:37:10,102 - INFO - Processing: WANJIRU BENJAMIN MAINA (A001370113)
+2026-02-24 16:37:12,492 - INFO -    Match Found: WANJIRU BENJAMIN MAINA
+2026-02-24 16:37:15,578 - INFO -    SUCCESS: A001370113 marked as commited.
+2026-02-24 16:37:16,579 - INFO - Processing: DAVID RIOBAI (00)
+2026-02-24 16:37:19,356 - WARNING -    No portal match found for DAVID RIOBAI with prefix 
+2026-02-24 16:37:19,356 - INFO - Processing: KELVIN KINYANJUI (A000547213)
+2026-02-24 16:37:21,697 - WARNING -    No portal match found for KELVIN KINYANJUI with prefix A000547
+2026-02-24 16:37:21,697 - INFO - Processing: FELIX NYAGUNE (A000998993)
+2026-02-24 16:37:24,015 - WARNING -    No portal match found for FELIX NYAGUNE with prefix A000998
+2026-02-24 16:37:24,016 - INFO - Processing: LENNY MAINA (A000518677)
+2026-02-24 16:37:26,343 - WARNING -    No portal match found for LENNY MAINA with prefix A000518
+2026-02-24 16:37:26,343 - INFO - Processing: DANIEL MWANGI (99)
+2026-02-24 16:37:29,078 - WARNING -    No portal match found for DANIEL MWANGI with prefix 
+2026-02-24 16:37:29,078 - INFO - Processing: DEBORAH WANGUI (87)
+2026-02-24 16:37:31,811 - WARNING -    No portal match found for DEBORAH WANGUI with prefix 
+2026-02-24 16:37:31,812 - INFO - Processing: STEPHEN KITHEKA (A001045522)
+2026-02-24 16:37:34,167 - WARNING -    No portal match found for STEPHEN KITHEKA with prefix A001045
+2026-02-24 16:37:34,167 - INFO - Processing: DORCAS NYANSIABOKA (111)
+2026-02-24 16:37:36,894 - WARNING -    No portal match found for DORCAS NYANSIABOKA with prefix 
+2026-02-24 16:37:36,895 - INFO - Processing: CHRIS MUSEMBI MUOKA (A000683881)
+2026-02-24 16:37:39,243 - WARNING -    No portal match found for CHRIS MUSEMBI MUOKA with prefix A000683
+2026-02-24 16:37:39,243 - INFO - Processing: DORCAS KENDI (A001109996)
+2026-02-24 16:37:41,566 - WARNING -    No portal match found for DORCAS KENDI with prefix A001109
+2026-02-24 16:37:41,566 - INFO - Processing: SIMON TAJEU (A000953392)
+2026-02-24 16:37:43,918 - WARNING -    No portal match found for SIMON TAJEU with prefix A000953
+2026-02-24 16:37:43,918 - INFO - Processing: MARY MURUGI (A001402081)
+2026-02-24 16:37:46,265 - WARNING -    No portal match found for MARY MURUGI with prefix A001402
+2026-02-24 16:37:46,265 - INFO - Processing: JONATHAN KASAINE (23)
+2026-02-24 16:37:48,963 - WARNING -    No portal match found for JONATHAN KASAINE with prefix 
+2026-02-24 16:37:48,963 - INFO - Processing: AMOS PARSIMEI (231)
+2026-02-24 16:37:51,554 - WARNING -    No portal match found for AMOS PARSIMEI with prefix 
+2026-02-24 16:37:51,554 - INFO - Processing: ALEX NJOROGE (876)
+2026-02-24 16:37:54,313 - WARNING -    No portal match found for ALEX NJOROGE with prefix 
+2026-02-24 16:37:54,314 - INFO - Processing: HELLEN KERUBO (A000359251)
+2026-02-24 16:37:56,678 - WARNING -    No portal match found for HELLEN KERUBO with prefix A000359
+2026-02-24 16:37:56,678 - INFO - Processing: STEPHEN KARIUKI (A001025481)
+2026-02-24 16:37:59,026 - WARNING -    No portal match found for STEPHEN KARIUKI with prefix A001025
+2026-02-24 16:37:59,026 - INFO - Processing: VANESSA WARINGA (788)
+2026-02-24 16:38:01,786 - WARNING -    No portal match found for VANESSA WARINGA with prefix 
+2026-02-24 16:38:01,864 - INFO - Execution Finished.
