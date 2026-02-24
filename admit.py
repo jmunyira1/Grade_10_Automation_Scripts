@@ -149,7 +149,6 @@ try:
             found_match = False
 
             for row in rows:
-                try:
                     web_id = row.find_element(By.CSS_SELECTOR, "div[data-field='assessment_number']").text.strip()
                     web_name_raw = row.find_element(By.CSS_SELECTOR, "div[data-field='student_name']").text
                     web_name = " ".join(web_name_raw.split()).upper()
@@ -194,10 +193,6 @@ try:
                         logging.info(f"   SUCCESS: {acc_no} marked as commited.")
                         found_match = True
                         time.sleep(1.0)
-                        break
-
-                except StaleElementReferenceException:
-                    break  # Re-run search if DOM shifted
 
             if not found_match:
                 logging.warning(f"   No portal match found for {db_name} with prefix {search_term}")

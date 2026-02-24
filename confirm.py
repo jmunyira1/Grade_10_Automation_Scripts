@@ -66,15 +66,12 @@ targets = {}
 try:
     conn = db_driver.connect(**DB_CONFIG)
     cursor = conn.cursor()
-    query = """
-            UPDATE students
-            SET commited = 0
-            """
-    cursor.execute(query)
+
     query = """
             SELECT assessment_no, admission_key, name
             FROM students
             WHERE admitted = 1 
+            AND commited=0
               AND admission_key IS NOT NULL \
             """
     cursor.execute(query)
