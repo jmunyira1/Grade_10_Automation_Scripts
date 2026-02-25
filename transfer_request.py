@@ -130,7 +130,8 @@ try:
                     FROM students s
                     WHERE s.admitted = 1 \
                       AND s.commited = 0 \
-                      AND s.admission_key IS NOT NULL; \
+                      AND s.admission_key IS NOT NULL\
+                      AND s.adm_no IS NOT NULL; \
                     """
     cursor.execute(query_targets)
     targets_data = cursor.fetchall()  # List of (Assessment, Key)
