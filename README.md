@@ -12,7 +12,6 @@ tech:
   - python-dotenv
   - RapidFuzz
   - Logging module
-live_url: https://placement.education.go.ke
 github_url: https://github.com/jmunyira1/Grade_10_Automation_Scripts
 featured: false
 active: true
